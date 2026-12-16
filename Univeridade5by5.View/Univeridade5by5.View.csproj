@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Universidade5by5.Models\Universidade5by5.Models.csproj" />
+    <ProjectReference Include="..\Universidade5by5.Repository\Universidade5by5.Repository.csproj" />
+  </ItemGroup>
+
+</Project>
