@@ -8,5 +8,11 @@ namespace Universidade5by5.Models
     {
         public string Number { get; set; }
         public string Type { get; set; }
+
+        public Phone(string number, string type)
+        {
+            Number = number;
+            Type = type;
+        }
     }
 }

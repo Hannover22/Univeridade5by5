@@ -13,5 +13,12 @@ namespace Universidade5by5.Models
             this.Name = name;
             this.CPF = cpf;
         }
+        
+        public Student(int ra, string name, string cpf)
+        {
+            this.RA = ra;
+            this.Name = name;
+            this.CPF = cpf;
+        }
     }
 }
