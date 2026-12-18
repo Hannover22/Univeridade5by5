@@ -68,6 +68,6 @@ Para executar o projeto, é necessário ter instalado:
 
 Desenvolvido por [Hannover22](https://github.com/Hannover22).
 
----
+----
 
 *Projeto desenvolvido com finalidade educacional e de aprendizado em desenvolvimento de software.*
